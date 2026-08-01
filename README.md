@@ -8,8 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=670&height=44&lines=Every%20bug%20leaves%20tracks.%20I%20enjoy%20the%20hunt." alt="Typing headlines" />
 </p>
 
-### About Me
-
 ## About the Wolf  
 Always following the next trail.  
 I'm a Computer Science student driven by curiosity and a love for solving difficult problems. I enjoy building software, learning new technologies, and exploring everything from web development and automation to AI and cybersecurity.  
